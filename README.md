@@ -8,6 +8,8 @@ I support mission-critical healthcare networks at Sanford Health across the Mars
 
 ## Engineering portfolio
 
+**Interactive lab:** [Explore network failover in NetTwin](https://sandeeplingam1.github.io/NetTwin/).
+
 | Project | Engineering focus |
 | --- | --- |
 | [NetLens](https://github.com/sandeeplingam1/NetLens) | Network engineering desktop workspace: SSH, serial connectivity and AI-assisted troubleshooting |
