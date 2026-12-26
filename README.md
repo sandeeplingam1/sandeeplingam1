@@ -2,28 +2,28 @@
 
 **Network Engineer · Enterprise Infrastructure · Applied AI**
 
-Engineering continuity of care.
+*Engineering continuity of care.*
 
-I work at Sanford Health in the Marshfield Clinic region, supporting mission-critical healthcare networks across Wisconsin and Michigan. My work spans enterprise routing and switching, wireless infrastructure, data center modernization, network security and operational automation. I build independent software projects that explore how AI can make infrastructure engineering more reliable, observable and efficient.
+I support mission-critical healthcare networks at Sanford Health across the Marshfield Clinic region in Wisconsin and Michigan. My work spans routing and switching, data centers, wireless infrastructure, network security and operational automation. I use independent engineering projects to explore more resilient, observable and intelligent infrastructure.
 
-### Selected projects
+## Engineering portfolio
 
 | Project | Engineering focus |
 | --- | --- |
-| [NetLens](https://github.com/sandeeplingam1/NetLens) | Desktop network operations workspace with terminal connectivity and AI-assisted troubleshooting |
-| [Road Vision Pilot](https://github.com/sandeeplingam1/road-vision-pilot) | Edge AI, event-driven cloud architecture and human-in-the-loop infrastructure inspection |
-| [DecisionBox](https://github.com/sandeeplingam1/Decision-Box) | AI-assisted decision support, policy controls and auditability |
-| [DesiCultor ETL](https://github.com/sandeeplingam1/DesiCultor-ETL) | Agricultural market-data ingestion, transformation, analysis and visualization |
-| [Driver Drowsiness Detection](https://github.com/sandeeplingam1/Driver-Drowsiness-Detection) | Computer vision and time-series fatigue-indicator analysis |
-| [People Counter](https://github.com/sandeeplingam1/People-Counter) | Computer vision and occupancy estimation |
+| [NetLens](https://github.com/sandeeplingam1/NetLens) | Network engineering desktop workspace: SSH, serial connectivity and AI-assisted troubleshooting |
+| [NetTwin](https://github.com/sandeeplingam1/NetTwin) | Network resilience simulation, failure scenarios and interactive topology analysis |
+| [ConfigGuard](https://github.com/sandeeplingam1/ConfigGuard) | Offline configuration drift detection and explainable policy validation |
+| [Road Vision Pilot](https://github.com/sandeeplingam1/road-vision-pilot) | Edge AI, cloud event processing and human-in-the-loop infrastructure inspection |
+| [DecisionBox](https://github.com/sandeeplingam1/Decision-Box) | Decision support, policy enforcement and auditability |
+| [DesiCultor ETL](https://github.com/sandeeplingam1/DesiCultor-ETL) | Agricultural market-data pipelines, transformation and analytics |
 
-### Engineering focus
+## Engineering disciplines
 
-- **Infrastructure:** enterprise and data center networking, high availability, network modernization and wireless systems.
-- **Automation:** network operations, repeatable workflows, observability and tooling.
-- **Applied AI:** retrieval-augmented generation, AI-assisted diagnostics and governed decision support.
-- **Software engineering:** Python, TypeScript, APIs, testing and reproducible deployment.
+- **Infrastructure:** enterprise networking, data center modernization, high availability and wireless.
+- **Automation:** configuration validation, failure analysis and repeatable operations.
+- **Applied AI:** network diagnostics, retrieval-augmented generation and governed decision support.
+- **Software engineering:** Python, TypeScript, APIs, automated testing and reproducible workflows.
 
-The repositories here represent independent projects and technical experiments, not employer systems or production deployments. Project documentation distinguishes implemented features from planned work.
+These repositories document independent prototypes and technical experiments using synthetic or public data, not employer systems or production deployments.
 
-[LinkedIn](https://www.linkedin.com/in/sandeep-lingam/)
+[Connect on LinkedIn](https://www.linkedin.com/in/sandeep-lingam/)
